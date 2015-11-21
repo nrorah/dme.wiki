@@ -7,9 +7,9 @@ Commit yang tadi kita lakukan hanya akan disimpan pada repository lokal yang ada
 Step by step-nya adalah sebagai berikut
 
 Buat terlebih dahulu akun di Github.com , caranya segampang mendaftar Facebook
-Downloadl software Git di http://git-scm.com/downloads, sesuaikan dengan sistem operasi yang kamu gunakan. Saya menggunakan Windows, kemudian install
-Masuk ke direktori tempat proyek PHP kalian berada, misal “C:/XAMPP/htdocs/ProyekPHP“. Source code yang ada pada folder ProyekPHP ini yang akan kita masukkan ke repository Git dan kita upload ke Github
-Untuk pengguna Windows klik kanan didalam folder ProyekPHP dan pilih Git Bash. 
+Download software Git di http://git-scm.com/downloads, sesuaikan dengan sistem operasi yang kamu gunakan. Saya menggunakan Windows, kemudian install
+Masuk ke direktori tempat proyek kalian berada, misal “C:/XAMPP/htdocs/projectkamu“. Source code yang ada pada folder projectkamu ini yang akan kita masukkan ke repository Git dan kita upload ke Github
+Untuk pengguna Windows klik kanan didalam folder projectkamu dan pilih Git Bash. 
 Lakukan inisialisasi dengan mengetikkan perintah berikut pada Git Bash tadi
 
     git init 
@@ -26,17 +26,17 @@ Perintah tersebut akan memasukkan seluruh file dan folder yang ada pada folder P
     git add nama_folder
 
 Setelah itu kita siap untuk menyimpan source code kita kedalam repository. Ketikkan perintah berikut
-    git commit -m &quot;Commit Pertama, Versi 1&quot;
+    git commit -m "Commit Pertama, Versi 1"
 
 Perintah diatas akan menyimpan source code kita sekaligus memberikan catatan supaya mudah kita ingat
-Sekarang login ke Github.com dan buatlah sebuah repository baru dengan mengeklik tombol yang terletak pada kanan atas. 
+Sekarang login ke Github.com dan buatlah sebuah repository baru dengan mengklik tombol yang terletak pada kanan atas. 
 
 Membuat Repo Baru
 
 Buat repository dengan nama “Projectkamu” misalnya
        
 Setelah itu klik tombol “Create repository”
-Sekarang kita bisa mengakses remote repository dengan url https://github.com/blinkawan/PHPKeren.git misalnya
+Sekarang kita bisa mengakses remote repository dengan url https://github.com/nrorah/projectkamu.git misalnya
 Kembali ke Git Bash. Tambahkan remote repository yang barusan kita buat supaya proyek kita bisa diupload. Berikut perintahnya
 
     git remote add origin https://github.com/nrorah/projectkamu.git
