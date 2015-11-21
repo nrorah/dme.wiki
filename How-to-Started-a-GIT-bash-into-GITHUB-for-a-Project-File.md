@@ -26,6 +26,7 @@ Perintah tersebut akan memasukkan seluruh file dan folder yang ada pada folder P
     git add nama_folder
 
 Setelah itu kita siap untuk menyimpan source code kita kedalam repository. Ketikkan perintah berikut
+    
     git commit -m "Commit Pertama, Versi 1"
 
 Perintah diatas akan menyimpan source code kita sekaligus memberikan catatan supaya mudah kita ingat
